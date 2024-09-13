@@ -49,11 +49,11 @@ Content-Disposition: form-data; name="Button1"
 
 1234.zip 配置，需要设置压缩密码：`88905958`
 
-![image-20240726135032717](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407261350756.png)
+![image-20240726135032717](../images/202407261350756.png)
 
-![image-20240726135135002](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407261351049.png)
+![image-20240726135135002](../images/202407261351049.png)
 
-![image-20240726134952383](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407261349427.png)
+![image-20240726134952383](../images/202407261349427.png)
 
 文件上传路径
 

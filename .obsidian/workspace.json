@@ -1,0 +1,173 @@
+{
+  "main": {
+    "id": "26e7426723644fdd",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ca3e109d29604cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2713955231f7be44",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "用友OA/畅捷通CRM系统newleadset.php接口存在SQL注入漏洞.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7856f3ef697794b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a5b2a1ec37631dd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65de08c0dc8d7b48",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "d6014ab984453b4b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "32620e5dfd209f7f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 256.5
+  },
+  "right": {
+    "id": "5c74cd1040ad95bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "b223d4d20c244bbe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "823618a9b71be881",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "用友OA/畅捷通CRM系统newleadset.php接口存在SQL注入漏洞.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "a370fb592d759f7f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "用友OA/畅捷通CRM系统newleadset.php接口存在SQL注入漏洞.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "075d8193deae63bf",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "9c0b0ccd3d2ad538",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "用友OA/畅捷通CRM系统newleadset.php接口存在SQL注入漏洞.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "2713955231f7be44",
+  "lastOpenFiles": [
+    "README.md",
+    "Untitled.md",
+    "images/202407261349427.png",
+    "images/202407261351049.png",
+    "images/202407261350756.png",
+    "images/d0ffa0f8-63dc-44e5-8711-d64d16ce9653.png",
+    "昂捷ERP/昂捷ERP WebService接口 SQL注入漏洞(QVD-2023-45071)~.md",
+    "images/0537ac47-e89a-41fa-b925-cca83fba75ae.png",
+    "images/a0b95351-845e-49c5-ba1e-8831cf85df9e.png",
+    "安恒/安恒明御安全网关远程命令执行漏洞~.md",
+    "images/a21845c0-ab48-46ea-b71b-9a168697ff7c.png",
+    "安美数字酒店宽带运营系统/安美数字酒店宽带运营系统weather.php任意文件读取漏洞~.md",
+    "images/202408122118099.png",
+    "images",
+    "未命名文件夹",
+    "微擎/微擎-AccountEdit-file-upload文件上传漏洞.md",
+    "交易所系统/仿新浪外汇余额宝时间交易所任意文件读取.md",
+    "风速科技统一认证平台/风速科技统一认证平台存在密码重置漏洞.md",
+    "分发签名系统/APP分发签名系统index-uplog.php存在任意文件上传漏洞.md",
+    "奥威亚视频云平台/奥威亚云视频平台UploadFile.aspx存在文件上传漏洞.md",
+    "奥威亚视频云平台/奥威亚视频云平台VideoCover.aspx接口存在任意文件上传漏洞.md"
+  ]
+}
