@@ -22,4 +22,4 @@ Accept: text/html, image/gif, image/jpeg, *; q=.2, */*; q=.2
 Content-Length: 0
 ```
 
-![image-20240604085832753](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406040858859.png)
+![image-20240604085832753](images/FSBV1202406040858859.png)

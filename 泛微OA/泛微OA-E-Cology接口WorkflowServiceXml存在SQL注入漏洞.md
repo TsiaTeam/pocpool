@@ -33,9 +33,9 @@ Content-Length: 487
 </soapenv:Envelope>
 ```
 
-![image-20240713144906637](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407131449840.png)
+![image-20240713144906637](images/1DCWW202407131449840.png)
 
-![image-20240713144940509](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407131449561.png)
+![image-20240713144940509](images/uLxvA202407131449561.png)
 
 
 

@@ -42,8 +42,8 @@ affairMemberId=wLoi
 affairMemberName=wLoi
 ```
 
-![image-20230426151343095](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407030924382.png)
+![image-20230426151343095](images/tJb0s202407030924382.png)
 
 使用工具解密 `https://github.com/wafinfo/DecryptTools`
 
-![image-20240703092430361](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407030924444.png)
+![image-20240703092430361](images/EH8RK202407030924444.png)

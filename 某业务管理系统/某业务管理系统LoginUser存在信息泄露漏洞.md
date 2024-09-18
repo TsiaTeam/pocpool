@@ -25,7 +25,7 @@ Connection: keep-alive
 {"RecordID":"admin","password":"11111","undefined":"登录","language":"zh-CN"}
 ```
 
-![image-20240821111211654](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408211112724.png)
+![image-20240821111211654](images/H6L0p202408211112724.png)
 
 
 

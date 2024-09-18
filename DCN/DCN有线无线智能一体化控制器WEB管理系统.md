@@ -18,4 +18,4 @@ Content-Length: 2
 
 
 
-![image-20240525204429235](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405252044322.png)
+![image-20240525204429235](images/pLpUq202405252044322.png)

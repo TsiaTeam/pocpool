@@ -27,7 +27,7 @@ SOAPAction: "http://tempuri.org/GetEnterprise"
 </soap:Envelope>
 ```
 
-![image-20240730093905712](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407300939798.png)
+![image-20240730093905712](images/gOdMe202407300939798.png)
 
 **第二步：获取token**
 
@@ -49,7 +49,7 @@ SOAPAction: "http://tempuri.org/GetToken"
 </soap:Envelope>
 ```
 
-![image-20240730093936752](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407300939822.png)
+![image-20240730093936752](images/5XirS202407300939822.png)
 
 **第三步：SQL注入，token处填入上面获取的**
 
@@ -71,7 +71,7 @@ SOAPAction: "http://tempuri.org/DoQuery"
 </soap:Envelope>
 ```
 
-![image-20240730094018683](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407300941078.png)
+![image-20240730094018683](images/DmycS202407300941078.png)
 
 
 

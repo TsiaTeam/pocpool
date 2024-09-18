@@ -17,4 +17,4 @@ host：127.0.0.1
 ping_cmd=8.8.8.8|cat /etc/passwd>1.txt
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407190100660.png)
+![image.png](images/n4X2p202407190100660.png)

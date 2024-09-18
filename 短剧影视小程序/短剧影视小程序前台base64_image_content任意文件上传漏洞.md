@@ -27,7 +27,7 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 base64=data:image/php;base64,YTw/cGhwIHBocGluZm8oKTs/Pg==
 ```
 
-![image-20240902102758828](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202409021027916.png)
+![image-20240902102758828](images/tcWjD202409021027916.png)
 
 
 

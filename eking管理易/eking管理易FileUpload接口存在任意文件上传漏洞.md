@@ -23,6 +23,6 @@ Content-Disposition: form-data; name="uplo_file"; filename="rce.jpg"
 --WebKitFormBoundaryHHaZAYecVOf5sfa6--
 ```
 
-![d6195b5041564ca4bb7b6ae0a4437513.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407301642889.png)
+![d6195b5041564ca4bb7b6ae0a4437513.png](images/PSTwu202407301642889.png)
 
-![25f79982d40949828bd29e1d81404123.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407301643141.png)
+![25f79982d40949828bd29e1d81404123.png](images/d4K23202407301643141.png)

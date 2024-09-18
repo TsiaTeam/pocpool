@@ -20,4 +20,4 @@ Connection: keep-alive
 Cookie: PHPSESSID=f8la8ttr74fkge0pttpc626p45
 ```
 
-![image-20240730213144361](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407302131431.png)
+![image-20240730213144361](images/xyg1d202407302131431.png)

@@ -31,7 +31,7 @@ Content-Type: multipart/form-data
 ------9979a3f1-cdb1-43af-af88-a9b48b67cf71--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407101850568.png)
+![img](images/X6iOZ202407101850568.png)
 
 
 

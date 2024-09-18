@@ -20,4 +20,4 @@ Connection: close
 Upgrade-Insecure-Requests: 1
 ```
 
-![用友U8CloudSQL注入](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407122050039.png)
+![用友U8CloudSQL注入](images/Elonl202407122050039.png)

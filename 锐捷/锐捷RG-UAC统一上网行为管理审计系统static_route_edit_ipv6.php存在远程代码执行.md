@@ -33,7 +33,7 @@ Content-Length: 68
 text_ip_addr=0000:0000:0000::0000&oldipmask=`id+>1.txt`&oldgateway=1
 ```
 
-![image-20240526190337901](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261903959.png)
+![image-20240526190337901](images/dKiKq202405261903959.png)
 
 
 
@@ -43,4 +43,4 @@ text_ip_addr=0000:0000:0000::0000&oldipmask=`id+>1.txt`&oldgateway=1
  /view/networkConfig/RouteConfig/StaticRoute/1.txt
 ```
 
-![image-20240526190430052](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261904115.png)
+![image-20240526190430052](images/IXHfg202405261904115.png)

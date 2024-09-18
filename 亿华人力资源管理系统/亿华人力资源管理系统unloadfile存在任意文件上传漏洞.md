@@ -38,4 +38,4 @@ Content-Disposition: form-data; name="filepath"
 -----------------------------21909179191068471382830692394—
 ```
 
-![image-20240707203045130](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407072030195.png)
+![image-20240707203045130](images/qKFaU202407072030195.png)

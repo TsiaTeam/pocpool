@@ -32,6 +32,6 @@ Content-Type: image/jpeg
 ------WebKitFormBoundarydRVCGWq4Cx3Sq6tt
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131042971.png)
+![img](images/jVlo7202406131042971.png)
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131042601.png)
+![img](images/TBEw9202406131042601.png)

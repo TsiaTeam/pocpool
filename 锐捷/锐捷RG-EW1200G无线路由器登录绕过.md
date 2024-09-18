@@ -30,4 +30,4 @@ Connection: close
 {"username":"2","password":"123","timestamp":1692412880000}
 ```
 
-![image-20240526194459561](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261944604.png)
+![image-20240526194459561](images/uTZle202405261944604.png)

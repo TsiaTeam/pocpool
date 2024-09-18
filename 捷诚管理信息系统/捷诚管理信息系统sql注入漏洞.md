@@ -61,7 +61,7 @@ Content-Length: 316
 
 POST /EnjoyRMIS_WS/WS/POS/cwsoa.asmx HTTP/1.1
 User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:109.0) Gecko/20100101 Firefox/119.0
-Host: x.x.x.x![image.png](https://image.3001.net/images/20231122/1700631040_655d920042b6ad451a8e4.png!small)
+Host: x.x.x.x![image.png](images/UrdcM1700631040_655d920042b6ad451a8e4.png!small)
 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8
 Accept-Language: zh-CN,zh;q=0.8,zh-TW;q=0.7,zh-HK;q=0.5,en-US;q=0.3,en;q=0.2
 Accept-Encoding: gzip, deflate, br
@@ -81,4 +81,4 @@ Content-Length: 276
    </soap:Body>
 </soap:Envelope>
 ```
-![06af483645506a73282224859d3e03df](https://github.com/wy876/POC/assets/139549762/567ff592-a7c5-4c87-bb33-10220e8eb118)
+![06af483645506a73282224859d3e03df](images/Pr3Kc567ff592-a7c5-4c87-bb33-10220e8eb118)

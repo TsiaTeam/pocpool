@@ -23,7 +23,7 @@ Upgrade-Insecure-Requests: 1
 Priority: u=1
 ```
 
-![image-20240713004046148](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407130040230.png)
+![image-20240713004046148](images/6UEXX202407130040230.png)
 
 ## 漏洞来源
 

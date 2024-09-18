@@ -42,6 +42,6 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 Host:
 ```
 
-![image-20240524233044125](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405242330199.png)
+![image-20240524233044125](images/Op0aB202405242330199.png)
 
-![image-20240524233826952](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405242338044.png)
+![image-20240524233826952](images/VOGrc202405242338044.png)

@@ -27,6 +27,6 @@ Content-Type: application/octet-stream
 --0300a03a9419748c18d96a7e6e03d7be6f7f3f1ef6df950f196738fe8230--
 ```
 
-![image-20240618124826420](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406181248478.png)
+![image-20240618124826420](images/xVmux202406181248478.png)
 
 访问路径：`http://127.0.0.1/upload/files/test.php`

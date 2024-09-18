@@ -11,12 +11,12 @@ app.name="用友 CRM"
 ```
 
 访问poc，页面返回空白
-![image](https://github.com/wy876/wiki/assets/139549762/75b9ae1d-43b2-4996-a1c9-a9d8bf50d388)
+![image](images/sh52C75b9ae1d-43b2-4996-a1c9-a9d8bf50d388)
 
 直接就访问主要就登录后台了
-![image](https://github.com/wy876/wiki/assets/139549762/9381b9d2-3f2f-4007-bab7-56d62d7c6e81)
+![image](images/yrRSG9381b9d2-3f2f-4007-bab7-56d62d7c6e81)
 
-![image](https://github.com/wy876/wiki/assets/139549762/6d6076b2-905d-4afe-8388-4ee532fd348a)
+![image](images/YQ7rp6d6076b2-905d-4afe-8388-4ee532fd348a)
 
 
 ## nuclei

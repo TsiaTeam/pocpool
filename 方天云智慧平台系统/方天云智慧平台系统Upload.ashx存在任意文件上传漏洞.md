@@ -25,8 +25,8 @@ Content-Type: image/jpeg
 ------WebKitFormBoundarySl8siBbmVicABvTX--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407311743390.png)
+![img](images/32lTG202407311743390.png)
 
 文件路径：`/UploadFile/CustomerFile/回显的路径`
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407311744590.png)
+![img](images/Vuzza202407311744590.png)

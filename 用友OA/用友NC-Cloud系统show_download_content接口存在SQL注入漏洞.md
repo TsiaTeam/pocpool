@@ -20,4 +20,4 @@ Accept-Language: zh-CN
 Connection: keep-alive
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202409031847062.png)
+![img](images/CJ6xH202409031847062.png)

@@ -20,4 +20,4 @@
 /admin/cache/deldir?backup_file=phar://图片地址
 ```
 
-![图片](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408281250731.webp)
+![图片](images/slsBI202408281250731.webp)

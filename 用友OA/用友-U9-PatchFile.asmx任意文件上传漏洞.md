@@ -32,6 +32,6 @@ Connection: close
  </soap:Envelope>
 ```
 
-![image-20240607192040364](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071920424.png)
+![image-20240607192040364](images/o1mkA202406071920424.png)
 
 路径：`http://127.0.0.1/CS/Office/AutoUpdates/bTRkH1.ashx`

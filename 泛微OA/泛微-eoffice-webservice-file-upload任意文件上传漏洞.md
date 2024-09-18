@@ -25,6 +25,6 @@ qqtest
 ----------------------------553898708333958420021355--
 ```
 
-![image-20240613103552387](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131035498.png)
+![image-20240613103552387](images/NTowG202406131035498.png)
 
 文件路径`http://127.0.0.1\attachment\文件名`

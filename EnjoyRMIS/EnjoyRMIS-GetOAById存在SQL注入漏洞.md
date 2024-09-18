@@ -27,4 +27,4 @@ SOAPAction: "http://tempuri.org/GetOAById"
 </soap:Envelope>
 ```
 
-![image-20240707203405896](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407072034047.png)
+![image-20240707203405896](images/ChDyG202407072034047.png)

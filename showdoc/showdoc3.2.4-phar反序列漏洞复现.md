@@ -64,7 +64,7 @@ namespace{
 
 user_token 可以使用 [showdoc<=3.2.5 注入漏洞](https://github.com/vulhub/vulhub/tree/master/showdoc/3.2.5-sqli)
 
-![image-20240605084947972](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071644333.png)
+![image-20240605084947972](images/ezpKl202406071644333.png)
 
 ```
 POST /server/index.php?s=/api/page/upload HTTP/1.1
@@ -99,11 +99,11 @@ Content-Type: image/png
 
 ```
 
-![image-20240607163524529](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071635754.png)
+![image-20240607163524529](images/YHqYN202406071635754.png)
 
 访问链接获取上传的文件路径
 
-![image-20240607163640002](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071636054.png)
+![image-20240607163640002](images/bkL1N202406071636054.png)
 
 ### 触发phar反序列漏洞
 
@@ -117,8 +117,8 @@ Accept-Language: zh-CN,zh;q=0.9
 Upgrade-Insecure-Requests: 1
 ```
 
-![image-20240607163847980](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071638037.png)
+![image-20240607163847980](images/YW5lo202406071638037.png)
 
-![image-20240607163904233](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071639270.png)
+![image-20240607163904233](images/HhqXL202406071639270.png)
 
-![image-20240607164014016](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071640065.png)
+![image-20240607164014016](images/fGAcP202406071640065.png)

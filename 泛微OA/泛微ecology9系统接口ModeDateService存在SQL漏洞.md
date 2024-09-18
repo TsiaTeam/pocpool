@@ -43,9 +43,9 @@ Content-Length: 405
 </soapenv:Envelope>
 ```
 
-![image-20240822185856455](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408221858526.png)
+![image-20240822185856455](images/VLUkq202408221858526.png)
 
-![image-20240822185904629](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408221859693.png)
+![image-20240822185904629](images/rZOFV202408221859693.png)
 
 ## 漏洞来源
 

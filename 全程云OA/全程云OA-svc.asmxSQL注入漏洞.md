@@ -30,4 +30,4 @@ Connection: close
 </soap:Envelope>
 ```
 
-![image-20240602200806606](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406022008666.png)
+![image-20240602200806606](images/VJpnB202406022008666.png)

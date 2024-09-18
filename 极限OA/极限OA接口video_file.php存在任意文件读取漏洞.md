@@ -8,4 +8,4 @@
 /general/mytable/intel_view/video_file.php?MEDIA_DIR=../../../inc/&MEDIA_NAME=oa_config.php 
 ```
 
-![image-20240621191009647](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211910698.png)
+![image-20240621191009647](images/eIodT202406211910698.png)

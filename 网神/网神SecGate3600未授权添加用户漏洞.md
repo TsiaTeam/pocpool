@@ -25,8 +25,8 @@ Connection: close
 type=saveAdmin&id=2&userName=audit&pwd=audit@1234&net=0.0.0.0&mask=0.0.0.0&port=ANY&allow=Y
 ```
 
-![image-20240803125438422](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031254480.png)
+![image-20240803125438422](images/Wgi7I202408031254480.png)
 
 使用添加的用户登录
 
-![image-20240803125457727](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031254792.png)
+![image-20240803125457727](images/U1f97202408031254792.png)

@@ -22,4 +22,4 @@ Host:
 Cookie: auth=序列化数据
 ```
 
-![image-20240803122910588](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031229659.png)
+![image-20240803122910588](images/WZFaW202408031229659.png)

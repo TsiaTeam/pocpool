@@ -52,5 +52,5 @@ http://xxx.xxx.xxx.xxx:8123/EnjoyRMIS_WS/WS/Hr/CWSHr.asmx?wsdl
 
 解析完成之后，即可对这些接口进行测试
 
-![image](https://github.com/wy876/POC/assets/139549762/c1206032-8405-40e4-8ab4-69a68ee22d7f)
+![image](images/88sgkc1206032-8405-40e4-8ab4-69a68ee22d7f)
 

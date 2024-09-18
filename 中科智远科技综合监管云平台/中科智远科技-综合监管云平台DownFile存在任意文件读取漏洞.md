@@ -15,4 +15,4 @@ icon_hash="-227059202"
 /Download/DownFile?fileName=../web.config
 ```
 
-![image-20240707202558023](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407072025096.png)
+![image-20240707202558023](images/BCHoe202407072025096.png)

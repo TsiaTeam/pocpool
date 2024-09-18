@@ -27,7 +27,7 @@ Content-Type: application/octet-stream
 --b0b0dcc3da2dd47434dfbafd7be4c6d5965a5bf03b1e9affc7e72eea848b--
 ```
 
-![image-20240613135537911](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131355980.png)
+![image-20240613135537911](images/3oNSt202406131355980.png)
 
 文件路径`http://127.0.0.1/images/scene/test.php`
 

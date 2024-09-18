@@ -35,4 +35,4 @@ Content-Type: application/x-www-form-urlencoded
 command=delNotice&noticeId=123';if (select IS_SRVROLEMEMBER('sysadmin'))=1 WAITFOR DELAY '0:0:5'--
 ```
 
-![image-20240718165542392](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407181655455.png)
+![image-20240718165542392](images/dASUx202407181655455.png)

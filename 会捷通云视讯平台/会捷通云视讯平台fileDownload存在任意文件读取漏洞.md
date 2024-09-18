@@ -24,4 +24,4 @@ Connection: close
 fullPath=/etc/passwd
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407081228835.png)
+![img](images/vPHyJ202407081228835.png)

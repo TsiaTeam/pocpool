@@ -78,4 +78,4 @@ Accept-Language: zh-CN,zh;q=0.9,en;q=0.8
 Connection: close
 ```
 
-![image](https://github.com/wy876/wiki/assets/139549762/3fc036a2-71e0-48b7-8a04-659c6281de5e)
+![image](images/x94Ye3fc036a2-71e0-48b7-8a04-659c6281de5e)

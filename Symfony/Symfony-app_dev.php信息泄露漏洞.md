@@ -8,4 +8,4 @@ Sensio Labs Symfony是法国Sensio Labs公司的一套免费的、基于MVC架�
 /app_dev.php/_profiler/open?file=app/config/parameters.yml
 ```
 
-![image-20240603090612812](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406030906924.png)
+![image-20240603090612812](images/jLKmA202406030906924.png)

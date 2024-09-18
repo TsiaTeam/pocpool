@@ -22,4 +22,4 @@ Connection: close
 
 写入`mht.txt`，文件访问`http://127.0.0.1/mht.txt`
 
-![image-20240621192248862](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211922899.png)
+![image-20240621192248862](images/3Mgf8202406211922899.png)

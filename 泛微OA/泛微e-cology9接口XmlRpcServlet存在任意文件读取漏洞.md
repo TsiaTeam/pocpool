@@ -29,7 +29,7 @@ Content-Length: 201
 </methodCall>
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407171252023.png)
+![img](images/f3ygt202407171252023.png)
 
 ### 获取数据库连接信息
 

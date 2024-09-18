@@ -23,4 +23,4 @@ Cookie: JSESSIONID=D92D72E197627037F9556C5625B4EFFA
 Connection: close
 ```
 
-![image-20240628210729948](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406282107001.png)
+![image-20240628210729948](images/n0oFK202406282107001.png)

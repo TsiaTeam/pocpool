@@ -22,4 +22,4 @@ Cookie: GOASESSID=i589f58naalabocmbidup7edl3
 Upgrade-Insecure-Requests: 1
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111952197.png)
+![img](images/hxQWR202407111952197.png)

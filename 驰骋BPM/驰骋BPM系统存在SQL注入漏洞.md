@@ -23,4 +23,4 @@ SELECT No,Pass FROM Port_Emp
 ------123128312312389898yd98ays98d--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408091048434.png)
+![img](images/IOhbM202408091048434.png)

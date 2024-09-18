@@ -18,4 +18,4 @@ Cookie: admin_id=1; gw_user_ticket=ffffffffffffffffffffffffffffffff; last_step_p
 old_pass=&password=Test123!@&repassword=Test123!@
 ```
 
-![image-20240714234418619](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407142344689.png)
+![image-20240714234418619](images/yOEJn202407142344689.png)

@@ -21,4 +21,4 @@ Cookie: myie=false; sl-session=dFmseghQeWZR/amIUs1SMQ==; myie=false
 Connection: close
 ```
 
-![image-20240628211018935](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406282110983.png)
+![image-20240628211018935](images/j67Zy202406282110983.png)

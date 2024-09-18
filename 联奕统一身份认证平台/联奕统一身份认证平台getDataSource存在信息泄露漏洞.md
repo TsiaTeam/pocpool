@@ -22,4 +22,4 @@ Connection: close
 0
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111939955.png)
+![img](images/diirm202407111939955.png)

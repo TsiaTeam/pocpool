@@ -36,7 +36,7 @@ Content-Length: 20
 peernode=`id+>1.txt`
 ```
 
-![image-20240526185502840](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261855901.png)
+![image-20240526185502840](images/jfwGS202405261855901.png)
 
 
 

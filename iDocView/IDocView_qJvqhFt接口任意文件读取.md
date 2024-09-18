@@ -15,4 +15,4 @@ Connection: close
 Accept-Encoding: gzip, deflate, br
 ```
 
-![ce0d852b440ac8879e92a2195011da03](https://github.com/wy876/wiki/assets/139549762/b1c29678-aef4-470e-9b44-2a4795b4b835)
+![ce0d852b440ac8879e92a2195011da03](images/dWLKVb1c29678-aef4-470e-9b44-2a4795b4b835)

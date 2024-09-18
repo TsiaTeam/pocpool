@@ -18,4 +18,4 @@ Blade-Auth: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZW5hbnRfaWQiOiIwMDAw
 Connection: close
 ```
 
-![效果图](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408062349399.png)
+![效果图](images/dQd67202408062349399.png)

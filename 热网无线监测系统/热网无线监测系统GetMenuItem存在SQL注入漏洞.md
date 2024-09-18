@@ -20,4 +20,4 @@ Content-Type: application/x-www-form-urlencoded
 name=1') waitfor delay '0:0:5'-- +
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202409081939869.png)
+![img](images/eGBkz202409081939869.png)

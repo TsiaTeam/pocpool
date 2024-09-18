@@ -28,9 +28,9 @@ Content-Type: image/jpeg
 ------21909179191068471382830692394--
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405300929469.png)
+![image.png](images/eYifp202405300929469.png)
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405300929751.png)
+![image.png](images/oGcV5202405300929751.png)
 
 需要搭配sql注入跑出文件路径
 

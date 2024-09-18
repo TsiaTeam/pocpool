@@ -15,6 +15,6 @@ GET /AuthToken/Index?loginName=System&token=c94ad0c0aee8b1f23b138484f014131f HTT
 Host: 
 ```
 
-![image-20240801195959160](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011959230.png)
+![image-20240801195959160](images/kdFW9202408011959230.png)
 
-![image-20240801200007710](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408012000770.png)
+![image-20240801200007710](images/qTI13202408012000770.png)

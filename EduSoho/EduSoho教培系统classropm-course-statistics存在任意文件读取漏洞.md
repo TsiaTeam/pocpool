@@ -22,4 +22,4 @@ Cookie: PHPSESSID=2vtqc388p6rhcueiipc5l97jtg
 Upgrade-Insecure-Requests: 1
 ```
 
-![image-20240707200131136](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407072001203.png)
+![image-20240707200131136](images/02Yio202407072001203.png)

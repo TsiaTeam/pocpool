@@ -82,11 +82,11 @@ if __name__ == '__main__':
 
 首先运行  service.py
 
-![image-20240715172141600](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407151723092.png)
+![image-20240715172141600](images/RxKiU202407151723092.png)
 
 接着运行exp.py
 
-![image-20240715172307594](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407151723670.png)
+![image-20240715172307594](images/zguK3202407151723670.png)
 
 
 

@@ -26,4 +26,4 @@ Content-Type: text/plain
 ----------------------------7--
 ```
 
-![image-20240531130717905](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405311307017.png)
+![image-20240531130717905](images/uzkKy202405311307017.png)

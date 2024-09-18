@@ -16,6 +16,6 @@ http://localhost:8088/system/dictData/getDictItems/sys_user,user(),1
 http://localhost:8088/system/dictData/loadDictItem/sys_user,user(),1?key=1
 ```
 
-![输入图片说明](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406281713539.png)
+![输入图片说明](images/2zgDs202406281713539.png)
 
-![](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406281713996.png)
+![](images/Xca18202406281713996.png)

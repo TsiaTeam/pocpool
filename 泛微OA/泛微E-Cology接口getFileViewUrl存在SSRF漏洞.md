@@ -26,7 +26,7 @@ Upgrade-Insecure-Requests: 1
 }
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407092255733.png)
+![img](images/8Q6Og202407092255733.png)
 
 ## afrog poc
 

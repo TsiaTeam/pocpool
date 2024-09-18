@@ -27,7 +27,7 @@ Sec-Fetch-User: ?1
 Priority: u=1
 ```
 
-![2024712-6](https://gitee.com/fushuling/cve/raw/master/2024712-6.png)
+![2024712-6](images/SkNAW2024712-6.png)
 
 
 
@@ -48,8 +48,8 @@ Sec-Fetch-User: ?1
 Priority: u=1
 ```
 
-![20224712-8](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407191227418.png)
+![20224712-8](images/UWtKZ202407191227418.png)
 
 ## 漏洞来源
 
-- ![](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407191227658.png)
+- ![](images/3VKjY202407191227658.png)

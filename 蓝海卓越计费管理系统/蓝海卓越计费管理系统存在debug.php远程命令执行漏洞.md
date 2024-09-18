@@ -20,4 +20,4 @@ X-Requested-With: XMLHttpRequest
 cmd=ls
 ```
 
-![image-20240525134604450](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405251346523.png)
+![image-20240525134604450](images/F6UY6202405251346523.png)

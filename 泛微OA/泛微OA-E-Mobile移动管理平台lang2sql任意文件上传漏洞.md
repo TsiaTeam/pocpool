@@ -32,6 +32,6 @@ qNZGimiejDiiR5HKHubtm3Ib5WeWUnM6
 --00content0boundary00--
 ```
 
-![image-20240602201513765](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406022015812.png)
+![image-20240602201513765](images/wVjGj202406022015812.png)
 
-![image-20240602201522994](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406022015032.png)
+![image-20240602201522994](images/mWKOA202406022015032.png)

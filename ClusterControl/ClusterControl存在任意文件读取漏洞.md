@@ -11,6 +11,6 @@ Accept-Encoding: identity
 User-Agent: python-urllib3/1.26.4
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011932688.png)
+![image.png](images/XUke4202408011932688.png)
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011932059.png)
+![image.png](images/FZjfo202408011932059.png)

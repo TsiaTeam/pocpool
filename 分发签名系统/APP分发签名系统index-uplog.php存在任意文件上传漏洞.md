@@ -46,7 +46,7 @@ Content-Type: image/jpeg
 
 ` /source/data/tmp/1-2.php`
 
-![image-20240621195533293](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211955382.png)
+![image-20240621195533293](images/rbhmZ202406211955382.png)
 
 ## 漏洞来源
 

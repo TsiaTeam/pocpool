@@ -14,7 +14,7 @@
 /admin/login/setpassword
 ```
 
-![图片](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408281245679.webp)
+![图片](images/0m8Xg202408281245679.webp)
 
 
 

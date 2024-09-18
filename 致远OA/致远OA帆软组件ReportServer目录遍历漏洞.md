@@ -14,4 +14,4 @@ title="致远A8-V5协同管理软件 V6.1sp1"
 /seeyonreport/ReportServer?op=fs_remote_design&cmd=design_list_file&file_path=../&currentUserName=admin&currentUserId=1&isWebReport=true
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131002733.png)
+![img](images/S8y9q202406131002733.png)

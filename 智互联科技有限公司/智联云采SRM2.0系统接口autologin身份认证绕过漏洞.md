@@ -15,6 +15,6 @@ GET /adpweb/static/..;/api/sys/app/autologin?loginName=admin HTTP/1.1
 Host: 
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202409031840266.png)
+![img](images/bMU6a202409031840266.png)
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202409031840544.png)
+![img](images/SoYPt202409031840544.png)

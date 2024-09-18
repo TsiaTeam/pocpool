@@ -14,4 +14,4 @@ app="泛微-OA（e-cology）"
 /portal/SptmForPortalThumbnail.jsp?preview=../ecology/WEB-INF/prop/weaver.properties
 ```
 
-![image-20240603134349033](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406031343093.png)
+![image-20240603134349033](images/SW9wa202406031343093.png)

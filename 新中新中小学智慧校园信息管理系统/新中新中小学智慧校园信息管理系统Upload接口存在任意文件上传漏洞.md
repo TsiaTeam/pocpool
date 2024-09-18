@@ -8,7 +8,7 @@
 body="/Login/IndexMobi"
 ```
 
-![image-20240712202008295](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407122020397.png)
+![image-20240712202008295](images/Mqkn5202407122020397.png)
 
 ## poc
 
@@ -29,7 +29,7 @@ Content-Type: image/jpg
 --00content0boundary00--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407122020837.png)
+![img](images/uez7M202407122020837.png)
 
 文件路径
 

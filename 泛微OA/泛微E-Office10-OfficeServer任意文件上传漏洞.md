@@ -35,7 +35,7 @@ Content-Disposition: form-data; name="FormData"
 ------WebKitFormBoundaryJjb5ZAJOOXO7fwjs--
 ```
 
-![image-20240524231729186](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405242317261.png)
+![image-20240524231729186](images/RQRJr202405242317261.png)
 
 
 

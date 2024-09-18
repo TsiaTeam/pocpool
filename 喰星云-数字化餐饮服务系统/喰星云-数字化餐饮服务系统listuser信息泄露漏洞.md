@@ -19,4 +19,4 @@ Accept: */*
 Connection: keep-alive
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407031710747.png)
+![img](images/qGopk202407031710747.png)

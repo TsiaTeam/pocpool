@@ -21,4 +21,4 @@ Accept-Language: zh-CN,zh;q=0.9
 Connection: close
 ```
 
-![image-20240806235606039](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408062356228.png)
+![image-20240806235606039](images/f9UJu202408062356228.png)

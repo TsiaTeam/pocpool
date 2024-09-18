@@ -20,4 +20,4 @@ Accept-Encoding: gzip, deflate, br
 Connection: close
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407041356777.png)
+![img](images/RtmdX202407041356777.png)

@@ -27,4 +27,4 @@ SOAPAction: "http://tempuri.org/GetCertificateInfoByStudentId"
 </soap:Envelope>
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211840774.png)
+![img](images/MEabT202406211840774.png)

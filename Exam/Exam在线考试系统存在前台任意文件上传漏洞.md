@@ -40,7 +40,7 @@ Content-Type: image/png
 ------WebKitFormBoundarye776qKJKlcGtVlH5--
 ```
 
-![image-20240708111744898](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407081117994.png)
+![image-20240708111744898](images/wmMGx202407081117994.png)
 
 ## 漏洞来源
 

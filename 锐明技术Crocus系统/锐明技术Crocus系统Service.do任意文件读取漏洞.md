@@ -22,4 +22,4 @@ X-Requested-With: XMLHttpRequest
 Connection: close
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407031718375.png)
+![img](images/2QTlL202407031718375.png)

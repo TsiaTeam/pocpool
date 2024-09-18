@@ -18,4 +18,4 @@ Accept-Encoding: gzip
 Connection: close
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407162014918.png)
+![img](images/psWYP202407162014918.png)

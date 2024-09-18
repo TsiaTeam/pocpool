@@ -8,7 +8,7 @@ PowerCreator接口 UploadResourcePic.ashx存在任意文件上传漏洞。攻击
 app="PowerCreator-CMS"
 ```
 
-![image-20240711194543726](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111945851.png)
+![image-20240711194543726](images/ZT5Tt202407111945851.png)
 
 ## poc
 
@@ -30,8 +30,8 @@ Content-Type: image/jpeg
 -----------------------------20873900192357278038549710136--
 ```
 
-![image-20240711194442981](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111944029.png)
+![image-20240711194442981](images/H8MPc202407111944029.png)
 
 文件路径 `http://127.0.0.1/ResourcePic/ODM4Mg==.ASPX`
 
-![image-20240711194519399](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111945443.png)
+![image-20240711194519399](images/Wa5nI202407111945443.png)

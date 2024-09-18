@@ -19,4 +19,4 @@ Connection: close
 
 
 
-![image-20240729163059414](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407291630480.png)
+![image-20240729163059414](images/2gJmM202407291630480.png)

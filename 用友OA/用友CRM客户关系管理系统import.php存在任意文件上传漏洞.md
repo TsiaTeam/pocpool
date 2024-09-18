@@ -39,6 +39,6 @@ help.php
 ------WebKitFormBoundarye0z8QbHs79gL8vW5--
 ```
 
-![image-20240719191343917](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407191913006.png)
+![image-20240719191343917](images/Wy19R202407191913006.png)
 
 文件路径：`http://ip/tmpfile/help.php`

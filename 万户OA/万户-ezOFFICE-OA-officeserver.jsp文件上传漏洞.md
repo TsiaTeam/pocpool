@@ -26,4 +26,4 @@ FILETYPE=Ly8uLi8uLi9wdWJsaWMvZWRpdC83Yzc1QWYuanNw
 
 文件路径`/defaultroot/public/edit/7c75Af.jsp`
 
-![image-20240626231259719](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406262312795.png)
+![image-20240626231259719](images/DJSTR202406262312795.png)

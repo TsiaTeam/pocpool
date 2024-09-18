@@ -34,11 +34,11 @@ Content-Length: 28
 phyport=`id+>2.txt`&vlanid=1
 ```
 
-![image-20240526191526483](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261915558.png)
+![image-20240526191526483](images/M5LAB202405261915558.png)
 
 文件路径`/view/networkConfig/vlan/2.txt`
 
-![image-20240526191600183](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261916232.png)
+![image-20240526191600183](images/lx77U202405261916232.png)
 
 
 

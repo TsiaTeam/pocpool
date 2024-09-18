@@ -30,4 +30,4 @@ interface=&destip=127.0.0.1;whoami
 
 使用密码登录` admin/hicomadmin`
 
-![image-20240621193046736](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211930785.png)
+![image-20240621193046736](images/ouhMi202406211930785.png)

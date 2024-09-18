@@ -29,9 +29,9 @@ expzhizhuo
 ----------------------------553898708333958420021355--
 ```
 
-![image-20240803161009171](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031610248.png)
+![image-20240803161009171](images/YHpqT202408031610248.png)
 
-![image-20240803161031683](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031610764.png)
+![image-20240803161031683](images/axm1q202408031610764.png)
 
 ## 漏洞来源
 

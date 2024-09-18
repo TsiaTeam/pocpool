@@ -34,10 +34,10 @@ Content-Length: 68
 key=`id+>3.txt`
 ```
 
-![image-20240526190815714](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261908795.png)
+![image-20240526190815714](images/Zp6bq202405261908795.png)
 
 
 
 文件路径 ` /view/vpn/autovpn/3.txt`
 
-![image-20240526190913268](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261909328.png)
+![image-20240526190913268](images/lFVvz202405261909328.png)

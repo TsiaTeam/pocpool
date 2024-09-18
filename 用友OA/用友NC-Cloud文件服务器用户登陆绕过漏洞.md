@@ -12,8 +12,8 @@ app="用友-NC-Cloud"
 
 访问/fs/出现如下页面，代表漏洞存在
 
-![图片](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407171304499.webp)
+![图片](images/MQXi8202407171304499.webp)
 
 输入任意用户名+密码登录，将登入时的数据进行抓包拦截其响应包，并将false值，修改成true放行即可成功绕过登录认证。
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407171305886.png)
+![img](images/CrK2d202407171305886.png)

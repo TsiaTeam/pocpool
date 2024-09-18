@@ -24,5 +24,5 @@ name=admin888&username=admin888&password=0e7517141fb53f21ee439b355b5a1d0a&roleid
 
 `0e7517141fb53f21ee439b355b5a1d0a` 明文为 `Admin@123`
 
-![image-20240521200022702](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405212000756.png)
+![image-20240521200022702](images/hypxb202405212000756.png)
 

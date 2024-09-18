@@ -35,7 +35,7 @@ Content-Length: 193
 </soap:Envelope>
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022234900.png)
+![image.png](images/2fios202407022234900.png)
 
 2. 使用上一步获取的code获取token
 
@@ -65,7 +65,7 @@ Content-Length: 274
 </soap:Envelope>
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022234913.png)
+![image.png](images/TpbbR202407022234913.png)
 
 3. 使用token获取数据库连接信息
 
@@ -95,4 +95,4 @@ Content-Length: 325
 </soap:Envelope>
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022234944.png)
+![image.png](images/ZDDAe202407022234944.png)

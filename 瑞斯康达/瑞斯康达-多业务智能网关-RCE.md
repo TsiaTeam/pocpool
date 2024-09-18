@@ -20,6 +20,6 @@ Accept-Encoding: gzip, deflate, br
 Connection: close
 ```
 
-![效果图](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271140951.png)
+![效果图](images/rEFDG202407271140951.png)
 
-![效果图](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271141489.png)
+![效果图](images/pijtJ202407271141489.png)

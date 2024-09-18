@@ -24,6 +24,6 @@ Accept-Language: zh-CN,zh;q=0.9
 Cookie: sysauth=80c79bd6ad9bfba9656b7a8bee2a988f
 ```
 
-![TOTOLINK-A6000R-RCE](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271211651.png)
+![TOTOLINK-A6000R-RCE](images/49qoq202407271211651.png)
 
-![TOTOLINK-A6000R-RCE](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271211927.png)
+![TOTOLINK-A6000R-RCE](images/Hu267202407271211927.png)

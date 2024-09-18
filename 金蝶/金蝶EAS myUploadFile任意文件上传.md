@@ -1,6 +1,6 @@
 
 ## 金蝶EAS myUploadFile任意文件上传
-![](https://mmbiz.qpic.cn/sz_mmbiz_png/Lc4ILVKo1g9cSbQc2icEW80fDeYIQ78YeAVSBibGsibyzialJJWOTNHIVt7dpyC4CDibfPeaI3Apn7jn4zHwhPpsWfg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+![](images/7Izlt640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
 
 ## fofa
 ```

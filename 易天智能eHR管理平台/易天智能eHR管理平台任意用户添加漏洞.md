@@ -22,6 +22,6 @@ Connection: close
 Priority: u=1
 ```
 
-![image-20240621193645026](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211936086.png)
+![image-20240621193645026](images/m9Y2s202406211936086.png)
 
-![image-20240621193657700](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211936732.png)
+![image-20240621193657700](images/rQYri202406211936732.png)

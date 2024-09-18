@@ -84,7 +84,7 @@ Content-Length: 3456
 }
 ```
 
-![image-20240809103956986](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408091039060.png)
+![image-20240809103956986](images/WH2Om202408091039060.png)
 
 ```json
 POST /jeecg-boot/jmreport/show?previousPage=xxx&jmLink=YWFhfHxiYmI= HTTP/1.1
@@ -100,7 +100,7 @@ Content-Length: 42
 }
 ```
 
-![image-20240809104034827](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408091040880.png)
+![image-20240809104034827](images/kEXak202408091040880.png)
 
 
 

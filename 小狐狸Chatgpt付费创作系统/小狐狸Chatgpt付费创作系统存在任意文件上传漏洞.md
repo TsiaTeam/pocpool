@@ -43,7 +43,7 @@ Content-Type: image/png
 ------WebKitFormBoundaryhp8gBUbCczcaLGAa--
 ```
 
-![image-20240803224143229](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408032241325.png)
+![image-20240803224143229](images/o9b0Z202408032241325.png)
 
 
 

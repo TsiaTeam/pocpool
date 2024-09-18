@@ -100,4 +100,4 @@ if __name__ == '__main__':
     main()
 ```
 
-![image-20240605084947972](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406050849021.png)
+![image-20240605084947972](images/ekrSr202406050849021.png)

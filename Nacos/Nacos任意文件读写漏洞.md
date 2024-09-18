@@ -73,7 +73,7 @@ public static void main(String[] args) throws Exception {
     }
 ```
 
-![image-20240827224619150](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408281104726.png)
+![image-20240827224619150](images/iYt5n202408281104726.png)
 
 
 

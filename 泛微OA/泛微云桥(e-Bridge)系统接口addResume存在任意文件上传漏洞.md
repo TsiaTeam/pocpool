@@ -44,9 +44,9 @@ Content-Type: application/octet-stream
 ------WebKitFormBoundaryD5Mawpg068t7pbxZ--
 ```
 
-![image-20240806141107108](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408061411331.png)
+![image-20240806141107108](images/l0NXD202408061411331.png)
 
-![image-20240806141122909](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408061411965.png)
+![image-20240806141122909](images/Ur8zZ202408061411965.png)
 
 ## 脚本
 

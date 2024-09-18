@@ -14,4 +14,4 @@
 /demo/proxy?url=file:///etc/passwd
 ```
 
-![image-20240707200736080](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407072007153.png)
+![image-20240707200736080](images/G0h39202407072007153.png)

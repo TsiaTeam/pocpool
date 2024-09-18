@@ -32,4 +32,4 @@ test
 ----------1638451160--
 ```
 
-![image-20240621190834410](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406211908456.png)
+![image-20240621190834410](images/FcevR202406211908456.png)

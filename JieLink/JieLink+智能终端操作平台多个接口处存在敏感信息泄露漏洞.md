@@ -64,4 +64,4 @@ Sec-GPC: 1
 Priority: u=1
 ```
 
-![image-20240820094038330](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408200941857.png)
+![image-20240820094038330](images/xAHnP202408200941857.png)

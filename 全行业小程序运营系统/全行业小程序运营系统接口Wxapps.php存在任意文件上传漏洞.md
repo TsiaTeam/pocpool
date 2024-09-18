@@ -38,7 +38,7 @@ Content-Type: image/jpeg
 ------WebKitFormBoundary03rNBzFMIytvpWhy--
 ```
 
-![image-20240714133917110](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407141339209.png)
+![image-20240714133917110](images/QPvYg202407141339209.png)
 
 ## 漏洞来源
 

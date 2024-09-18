@@ -20,7 +20,7 @@ Accept-Encoding: gzip, deflate
 Connection: close
 ```
 
-![image-20240727115946636](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407271159715.png)
+![image-20240727115946636](images/23tu1202407271159715.png)
 
 ## 漏洞来源
 

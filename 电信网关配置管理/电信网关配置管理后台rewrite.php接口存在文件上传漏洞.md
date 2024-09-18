@@ -29,6 +29,6 @@ Content-Disposition: form-data; name="uploadtime"
 ------WebKitFormBoundaryOKldnDPT--
 ```
 
-![image-20240531000747444](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405310007491.png)
+![image-20240531000747444](images/UGtgW202405310007491.png)
 
-![image-20240531000810820](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405310008855.png)
+![image-20240531000810820](images/TKVMQ202405310008855.png)

@@ -37,4 +37,4 @@ Content-Type: image/jpeg
 -----------------------------1193235141139104622277612664--
 ```
 
-![image-20240527192638132](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405271926196.png)
+![image-20240527192638132](images/0N2ta202405271926196.png)

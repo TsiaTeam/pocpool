@@ -37,6 +37,6 @@ Content-Type: application/octet-stream
 ------WebKitFormBoundarydRVCGWq4Cx3Sq6tt--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131040611.png)
+![img](images/teskd202406131040611.png)
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406131040672.png)
+![img](images/vGJmS202406131040672.png)

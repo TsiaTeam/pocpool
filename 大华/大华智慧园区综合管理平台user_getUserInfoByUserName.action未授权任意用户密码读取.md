@@ -18,4 +18,4 @@ Host: xxxxxxxxx
 Cookie: JSESSIONID=D99F6DAEA7EC0695266E95A1B1A529CC
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405262009978.png)
+![img](images/F1BOo202405262009978.png)

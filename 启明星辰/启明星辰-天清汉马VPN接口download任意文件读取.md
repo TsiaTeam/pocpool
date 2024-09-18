@@ -9,7 +9,7 @@ icon_hash="-15980305"
 app="网御星云-VPN" || (body="select_auth_method" && body="select_auth_input") || app="启明星辰-天清汉马VPN"
 ```
 
-![image-20240713133021846](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407131330925.png)
+![image-20240713133021846](images/xWzyS202407131330925.png)
 
 ## poc
 
@@ -32,7 +32,7 @@ sec-ch-ua-mobile: ?0
 sec-ch-ua-platform: "Windows"
 ```
 
-![image-20240713133201088](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407131332139.png)
+![image-20240713133201088](images/UIKZP202407131332139.png)
 
 ## afrog poc
 

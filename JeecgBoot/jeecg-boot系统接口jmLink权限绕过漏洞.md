@@ -27,7 +27,7 @@ Content-Length: 21
 {"sql":"select '1' "}
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408031043768.png)
+![img](images/cv0vH202408031043768.png)
 
 ## 漏洞来源
 

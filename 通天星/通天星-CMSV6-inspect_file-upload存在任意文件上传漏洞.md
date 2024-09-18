@@ -25,4 +25,4 @@ Content-Type: application/octet-stream
 --2e7688d712bcc913201f327059f9976b--
 ```
 
-![image-20240524224902984](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405242249085.png)
+![image-20240524224902984](images/JLmsK202405242249085.png)

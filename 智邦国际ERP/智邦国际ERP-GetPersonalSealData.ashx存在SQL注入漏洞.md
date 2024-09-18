@@ -21,4 +21,4 @@ Connection: close
 Upgrade-Insecure-Requests: 1
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405300011850.png)
+![img](images/nzgot202405300011850.png)

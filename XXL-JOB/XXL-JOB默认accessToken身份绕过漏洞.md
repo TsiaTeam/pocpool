@@ -51,7 +51,7 @@ Content-Length: 365
 }
 ```
 
-![image-20240706142307631](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407061423702.png)
+![image-20240706142307631](images/OMuCS202407061423702.png)
 
 ## 漏洞复现
 

@@ -22,4 +22,4 @@ Accept-Encoding: gzip, deflate
 json=null
 ```
 
-![1708927720796.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405242252677.png)
+![1708927720796.png](images/ic06m202405242252677.png)

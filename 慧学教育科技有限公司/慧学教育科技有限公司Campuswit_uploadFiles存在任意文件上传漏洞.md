@@ -39,4 +39,4 @@ Content-Type: text/php
 --00content0boundary00--
 ```
 
-![image-20240711184311236](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407111843311.png)
+![image-20240711184311236](images/svGma202407111843311.png)

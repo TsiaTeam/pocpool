@@ -19,4 +19,4 @@ Accept-Encoding: gzip, deflate
 Connection: close
 ```
 
-![img](https://i-blog.csdnimg.cn/direct/2493a6cdfcc046d6b686dae6f3615fee.png)
+![img](images/UxXB42493a6cdfcc046d6b686dae6f3615fee.png)

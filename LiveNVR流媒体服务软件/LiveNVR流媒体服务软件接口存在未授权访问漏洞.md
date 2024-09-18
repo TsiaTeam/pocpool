@@ -21,11 +21,11 @@ GET /api/v1/device/channeltree?serial=&pcode HTTP/1.1
 Host: 
 ```
 
-![image-20240719130739033](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407191307146.png)
+![image-20240719130739033](images/O25SK202407191307146.png)
 
 接口访问` /#/screen ` 可以看到后台信息了
 
-![image-20240719130703174](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407191307314.png)
+![image-20240719130703174](images/mbbcg202407191307314.png)
 
 ## 漏洞来源
 

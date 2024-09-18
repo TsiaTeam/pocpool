@@ -21,7 +21,7 @@ User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_3) AppleWebKit/605.1.15
 <%out.println("test");%>
 ```
 
-![图片](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406040902939.webp)
+![图片](images/zqY27202406040902939.webp)
 
 访问文件路径
 

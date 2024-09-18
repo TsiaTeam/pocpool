@@ -33,4 +33,4 @@ Content-Length: 27
 siteUrl=';select sleep(5)#'
 ```
 
-![image-20240712202339795](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407122023875.png)
+![image-20240712202339795](images/QsvXX202407122023875.png)

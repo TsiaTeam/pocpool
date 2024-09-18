@@ -23,4 +23,4 @@ Content-Length: 0
 
 ```
 
-![image-20240604085526465](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406040855573.png)
+![image-20240604085526465](images/ouXuj202406040855573.png)

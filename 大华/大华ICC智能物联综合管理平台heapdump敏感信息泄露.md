@@ -17,4 +17,4 @@ body="static/fontshd/font-hd.css" || body="客户端会小于800"
 
 
 
-![image-20240702231803309](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022318391.png)
+![image-20240702231803309](images/A8yyS202407022318391.png)

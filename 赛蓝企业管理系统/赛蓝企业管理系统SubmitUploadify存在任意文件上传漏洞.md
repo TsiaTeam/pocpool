@@ -42,4 +42,4 @@ Response.End();%>
 -----------------------------142851345723692939351758052805--
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408091056879.png)
+![img](images/NKZiS202408091056879.png)

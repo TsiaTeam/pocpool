@@ -20,9 +20,9 @@ Content-Type: application/x-www-form-urlencoded
 out_trade_no[0]=eq&out_trade_no[1]=1&out_trade_no[2]=phpinfo
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022240034.png)
+![img](images/Zouyr202407022240034.png)
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022240702.png)
+![img](images/lGc8w202407022240702.png)
 
 
 

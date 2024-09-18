@@ -48,6 +48,6 @@ Content-Length: 77
 serverUrl=http://xxxxxxxx:8877/jeecg.txt&requestBody=1&requestMethod=GET
 ```
 
-![image-20240526195416290](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261954336.png)
+![image-20240526195416290](images/TbbBD202405261954336.png)
 
-![image-20240526195357757](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405261953813.png)
+![image-20240526195357757](images/uYeHQ202405261953813.png)

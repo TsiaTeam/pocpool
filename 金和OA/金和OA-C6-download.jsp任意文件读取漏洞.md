@@ -15,4 +15,4 @@ app="Jinher-OA"
 /C6/Jhsoft.Web.module/testbill/dj/download.asp?filename=/c6/web.config
 ```
 
-![image-20240609162635854](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406091626910.png)
+![image-20240609162635854](images/c1NXV202406091626910.png)

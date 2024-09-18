@@ -27,4 +27,4 @@ SOAPAction: "http://tempuri.org/GetMessage"
 </soap:Envelope>
 ```
 
-![image-20240702222843669](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407022228746.png)
+![image-20240702222843669](images/JxYY1202407022228746.png)

@@ -22,4 +22,4 @@ Accept: */*
 Connection: keep-alive
 ```
 
-![用友NC warningDetailInfo接口存在SQL注入漏洞](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405251322607.png)
+![用友NC warningDetailInfo接口存在SQL注入漏洞](images/fKdOu202405251322607.png)

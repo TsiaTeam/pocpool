@@ -27,4 +27,4 @@ Te: trailers
 Connection: close
 ```
 
-![image.png](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406262255529.png)
+![image.png](images/8G6mj202406262255529.png)

@@ -30,4 +30,4 @@ System.err.println(e);
 }
 ```
 
-![image-20240806235929945](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408062359019.png)
+![image-20240806235929945](images/b2qXY202408062359019.png)

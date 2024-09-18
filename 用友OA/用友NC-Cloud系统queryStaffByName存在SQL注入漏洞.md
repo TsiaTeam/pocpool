@@ -19,4 +19,4 @@ Accept: text/html, image/gif, image/jpeg, *; q=.2, */*; q=.2
 Connection: close
 ```
 
-![image-20240801101631113](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408011016195.png)
+![image-20240801101631113](images/62vxL202408011016195.png)

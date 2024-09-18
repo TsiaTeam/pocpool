@@ -14,7 +14,7 @@ port:8999 product:"Oracle WebLogic Server"
 http://ip:8999/manage/fileDownloader?sec=1
 ```
 
-![image-20240822225543738](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408222255786.png)
+![image-20240822225543738](images/aySZK202408222255786.png)
 
 ```python
 import base64
@@ -119,4 +119,4 @@ if __name__ == "__main__":
 python3 poc.py --string ACHCJKFKHCJKKKJJIBBOCDPIHOEJIICHDGHGJEBABEAG
 ```
 
-![image-20240822225618589](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408222256627.png)
+![image-20240822225618589](images/HGvXc202408222256627.png)

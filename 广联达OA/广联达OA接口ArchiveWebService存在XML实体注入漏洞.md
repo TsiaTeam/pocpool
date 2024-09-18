@@ -29,4 +29,4 @@ SOAPAction: "http://GB/LK/Document/ArchiveService/ArchiveWebService.asmx/PostArc
 </soap:Envelope>
 ```
 
-![img](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407181247294.png)
+![img](images/cXOkA202407181247294.png)

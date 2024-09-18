@@ -8,7 +8,7 @@
 body="Login/QRLogin.ashx"
 ```
 
-![image-20240722163029952](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407221630031.png)
+![image-20240722163029952](images/MAlev202407221630031.png)
 
 ## poc
 

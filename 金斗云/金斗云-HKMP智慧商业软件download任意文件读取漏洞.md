@@ -18,4 +18,4 @@ Accept-Encoding: gzip
 Connection: close
 ```
 
-![「漏洞复现」金斗云 HKMP智慧商业软件 download 任意文件读取漏洞](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202407122046040.png)
+![「漏洞复现」金斗云 HKMP智慧商业软件 download 任意文件读取漏洞](images/GuAel202407122046040.png)

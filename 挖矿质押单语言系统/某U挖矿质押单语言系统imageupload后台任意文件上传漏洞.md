@@ -35,4 +35,4 @@ Content-Type: image/jpeg
 ------WebKitFormBoundary03rNBzFMIytvpWhy--
 ```
 
-![图片](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202408281248642.webp)
+![图片](images/e3qAx202408281248642.webp)

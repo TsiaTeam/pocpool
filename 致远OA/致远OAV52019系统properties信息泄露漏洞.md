@@ -19,4 +19,4 @@ Host: your-ip
 
 ```
 
-![image-20240523190028981](https://sydgz2-1310358933.cos.ap-guangzhou.myqcloud.com/pic/202405231900072.png)
+![image-20240523190028981](images/nS0cz202405231900072.png)
