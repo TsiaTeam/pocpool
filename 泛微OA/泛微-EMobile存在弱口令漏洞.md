@@ -10,4 +10,5 @@ app="泛微-EMobile"
 ```
 sysadmin/Weaver#2012!@#
 sysadmin/Weaver@2001
+msgadmin/Weaver#2012!@#
 ```
