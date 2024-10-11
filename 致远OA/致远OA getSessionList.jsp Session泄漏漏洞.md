@@ -47,6 +47,6 @@
 
 回显Session则存在漏洞
 
-![[CleanShot2024-09-21at20.19.59@2x.png]]
+![](images/CleanShot2024-09-21at20.19.59@2x.png)
 
 通过替换 Session即可登陆系统

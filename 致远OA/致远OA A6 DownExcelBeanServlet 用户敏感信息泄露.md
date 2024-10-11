@@ -14,4 +14,4 @@ title="致远A8+协同管理软件.A6
 /yyoa/DownExcelBeanServlet?contenttype=username&contentvalue=&state=1&per_id=0
 ```
 
-![[CleanShot2024-09-21at19.59.38@2x.png]]
+![](images/CleanShot2024-09-21at19.59.38@2x.png)

@@ -19,5 +19,5 @@
 /yyoa/ext/createMysql.jsp
 ```
 
-![[CleanShot2024-09-21at19.57.31@2x.png]]
-![[CleanShot2024-09-21at19.57.49@2x.png]]
+![](images/CleanShot2024-09-21at19.57.31@2x.png)
+![](images/CleanShot2024-09-21at19.57.49@2x.png)

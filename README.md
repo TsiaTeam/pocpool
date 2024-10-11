@@ -7,4 +7,8 @@
 - 将所有外链图片批量处理本地图片，并更新相应markdown文件
 - images移入相应漏洞文件夹内，便于分享单个类型漏洞时markdown文件打包
 - 处理脚本更新在根目录下，test.py
+### 更新 20241011
 
+>obsidian默认图片markdown语法有问题，不兼容其他软件，需调整设置
+
+![](images/CleanShot2024-10-11at21.30.37@2x.png)

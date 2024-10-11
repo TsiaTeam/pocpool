@@ -19,7 +19,7 @@
 /seeyon/management/status.jsp
 ```
 
-![[CleanShot2024-09-21at20.12.45@2x.png]]
+![](images/CleanShot2024-09-21at20.12.45@2x.png)
 
 ```
 后台密码为 WLCCYBD@SEEYON
@@ -33,7 +33,7 @@
 /seeyon/logs/v3x.log
 ```
 
-![[CleanShot2024-09-21at20.14.01@2x.png]]
+![](images/CleanShot2024-09-21at20.14.01@2x.png)
 
-![[CleanShot2024-09-21at20.14.19@2x.png]]
-![[CleanShot2024-09-21at20.14.31@2x.png]]
+![](images/CleanShot2024-09-21at20.14.19@2x.png)
+![](images/CleanShot2024-09-21at20.14.31@2x.png)

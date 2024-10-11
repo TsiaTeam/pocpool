@@ -30,8 +30,8 @@ Content-Type: image/png
 
 ----------------------------224583795361117896791928--
 ```
-![[CleanShot2024-10-11at18.29.54@2x.png]]
-![[CleanShot2024-10-11at18.31.05@2x.png]]
+![](images/CleanShot2024-10-11at20.53.18@2x.png)
+![](images/CleanShot2024-10-11at20.54.03@2x.png)
 # 文件拉取
 ```
 POST /IDWebSoft/JS/IDControls/UEditor/UEditorFillData.ashx?action=catchimage HTTP/1.1
@@ -46,4 +46,5 @@ Content-Length: 115
 
 source[]=http://host/IDWebSoft/Accessary/2024/09/FTBUpload/Image/6386304920707012904760118.jpg?.aspx
 ```
-![[CleanShot2024-10-11at18.31.33@2x.png]]
+![](images/CleanShot2024-10-11at20.54.34@2x.png)
+

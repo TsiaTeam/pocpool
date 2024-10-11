@@ -14,7 +14,7 @@
 /seeyon/thirdpartyController.do.css/..;/ajax.do
 ```
 
-![[CleanShot2024-09-21at20.16.25@2x.png]]
+![](images/CleanShot2024-09-21at20.16.25@2x.png)
 
 查看是否出现如上图异常，若存在则可能出现漏洞
 
@@ -69,11 +69,11 @@ webshell地址: /seeyon/apps_res/addressbook/images/config.jspx
 }
 ```
 
-![[CleanShot2024-09-21at20.17.25@2x.png]]
+![](images/CleanShot2024-09-21at20.17.25@2x.png)
 
 上传后请求webshell地址，访问返回出现如下图则成功写入
 
-![[CleanShot2024-09-21at20.17.46@2x.png]]
+![](images/CleanShot2024-09-21at20.17.46@2x.png)
 
 文件编码脚本, 自行进行自定义调试
 
@@ -96,4 +96,4 @@ echo $webshell;
 ?>
 ```
 
-![[CleanShot2024-09-21at20.18.11@2x.png]]
+![](images/CleanShot2024-09-21at20.18.11@2x.png)
